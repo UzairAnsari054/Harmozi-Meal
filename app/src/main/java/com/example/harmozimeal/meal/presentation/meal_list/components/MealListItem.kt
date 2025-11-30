@@ -60,8 +60,7 @@ fun MealListItem(
         Row(
             modifier = Modifier
                 .padding(16.dp)
-                .fillMaxWidth()
-                .height(IntrinsicSize.Min),
+                .fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {

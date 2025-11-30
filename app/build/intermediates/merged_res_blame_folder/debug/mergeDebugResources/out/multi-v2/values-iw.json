@@ -1,44 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.harmozimeal.app-mergeDebugResources-46:/values-iw/values-iw.xml",
+            "outputFile": "com.example.harmozimeal.app-mergeDebugResources-49:/values-iw/values-iw.xml",
             "map": [
                 {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/5467545e08a8d082d7d758984f8d1c4d/transformed/foundation-release/res/values-iw/values-iw.xml",
-                    "from": {
-                        "startLines": "2,3,4",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "55,135,222",
-                        "endColumns": "79,86,87",
-                        "endOffsets": "130,217,305"
-                    },
-                    "to": {
-                        "startLines": "29,115,116",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "2761,11386,11473",
-                        "endColumns": "79,86,87",
-                        "endOffsets": "2836,11468,11556"
-                    }
-                },
-                {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/40b388e87f6dcfe5093a5ab2eb10563f/transformed/core-1.17.0/res/values-iw/values-iw.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,149,251,348,445,546,646,752",
-                        "endColumns": "93,101,96,96,100,99,105,100",
-                        "endOffsets": "144,246,343,440,541,641,747,848"
-                    },
-                    "to": {
-                        "startLines": "30,31,32,33,34,35,36,111",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "2841,2935,3037,3134,3231,3332,3432,11021",
-                        "endColumns": "93,101,96,96,100,99,105,100",
-                        "endOffsets": "2930,3032,3129,3226,3327,3427,3533,11117"
-                    }
-                },
-                {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/e72e1d28c82aeca3bca53b8b7b6df72d/transformed/material3-release/res/values-iw/values-iw.xml",
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/1f40e2259d12f60339fb61268d36f015/transformed/material3-release/res/values-iw/values-iw.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -55,7 +21,24 @@
                     }
                 },
                 {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/78430eea2ff5856a2eb8e5a795ae71db/transformed/ui-release/res/values-iw/values-iw.xml",
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/1c6dba663c22bba7909ebb15be4a6cdb/transformed/core-1.17.0/res/values-iw/values-iw.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,149,251,348,445,546,646,752",
+                        "endColumns": "93,101,96,96,100,99,105,100",
+                        "endOffsets": "144,246,343,440,541,641,747,848"
+                    },
+                    "to": {
+                        "startLines": "30,31,32,33,34,35,36,111",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "2841,2935,3037,3134,3231,3332,3432,11021",
+                        "endColumns": "93,101,96,96,100,99,105,100",
+                        "endOffsets": "2930,3032,3129,3226,3327,3427,3533,11117"
+                    }
+                },
+                {
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/c5bdf32f6eb9e3bb17276319d282c7ac/transformed/ui-release/res/values-iw/values-iw.xml",
                     "from": {
                         "startLines": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -72,7 +55,24 @@
                     }
                 },
                 {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/3ed20a68097303deab1f16a4c4e1f8c0/transformed/appcompat-1.7.0/res/values-iw/values-iw.xml",
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/44e9e85b91d7ce4f913303c4c9389e6e/transformed/foundation-release/res/values-iw/values-iw.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,135,222",
+                        "endColumns": "79,86,87",
+                        "endOffsets": "130,217,305"
+                    },
+                    "to": {
+                        "startLines": "29,115,116",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "2761,11386,11473",
+                        "endColumns": "79,86,87",
+                        "endOffsets": "2836,11468,11556"
+                    }
+                },
+                {
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/ce99155d0f113be01ded7fea2f577696/transformed/appcompat-1.7.0/res/values-iw/values-iw.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",

@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.harmozimeal.app-mergeDebugResources-46:/values-v30/values-v30.xml",
+            "outputFile": "com.example.harmozimeal.app-mergeDebugResources-49:/values-v30/values-v30.xml",
             "map": [
                 {
-                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/e72e1d28c82aeca3bca53b8b7b6df72d/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "source": "/Users/uzair/.gradle/caches/8.11.1/transforms/1f40e2259d12f60339fb61268d36f015/transformed/material3-release/res/values-v30/values-v30.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

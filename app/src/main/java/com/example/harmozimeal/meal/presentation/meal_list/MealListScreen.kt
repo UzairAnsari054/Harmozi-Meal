@@ -45,7 +45,7 @@ import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun MealListScreenRoot(
-    viewModel: MealListViewModel = koinViewModel(),
+    viewModel: MealListViewModel,
     onMealClick: (Meal) -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -178,9 +178,9 @@ private fun MealListScreen(
                     ) {
                         when (pageIndex) {
                             0 -> {
-//                                if (state.isLoading) {
-//                                    CircularProgressIndicator()
-//                                } else {
+                                if (state.isLoading) {
+                                    CircularProgressIndicator()
+                                } else {
                                     when {
                                         state.errorMessage != null -> {
                                             Text(
@@ -210,7 +210,7 @@ private fun MealListScreen(
                                                 scrollState = searchResultsListState
                                             )
                                         }
-//                                    }
+                                    }
                                 }
                             }
 
